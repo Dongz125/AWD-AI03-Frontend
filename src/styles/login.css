@@ -1,0 +1,20 @@
+.login-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0f7fa, #e8eaf6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    width: 400px;
+}
+
+.login-title {
+    font-weight: 600;
+    color: #0d6efd;
+}
